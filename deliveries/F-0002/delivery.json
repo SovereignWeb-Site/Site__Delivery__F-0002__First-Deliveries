@@ -3,6 +3,8 @@
   "title": "Infographics that explain the Factory",
   "summary": "Request F-0002, the Factory's first service delivery: three infographics that explain what the Factory is, how a request flows, and what a delivery contains. Made with image models through OpenRouter, plus a hand-written SVG of each.",
   "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/F-0002/",
+  "card": "card.png",
+  "card_alt": "Infographics that explain the Factory. A delivery by the Factory. Beta.",
   "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
   "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
   "result_intro": "Three infographics, each in three versions. Select an image to open it full size.",

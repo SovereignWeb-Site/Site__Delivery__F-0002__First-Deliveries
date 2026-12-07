@@ -57,11 +57,14 @@ const lead = f => unesc((fs.readFileSync(path.join(ROOT, f), 'utf8').match(/<p c
   put(path.join(D, 'delivery.json'), {
     id: 'F-0002', title: 'Infographics that explain the Factory',
     summary: lead('site/deliveries/F-0002/index.html'),
-    base_url: `${HOME}F-0002/`, repository: 'https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries', factory_url: FACTORY,
+    base_url: `${HOME}F-0002/`, card: 'card.png', card_alt: 'Infographics that explain the Factory. A delivery by the Factory. Beta.', repository: 'https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries', factory_url: FACTORY,
     result_intro: 'Three infographics, each in three versions. Select an image to open it full size.',
     result, result_groups: groups,
   });
 }
+
+// F-0002's share card: the PNG that build.mjs drew with Playwright (CI has no Playwright), kept in tools/assets.
+fs.copyFileSync(new URL('./assets/F-0002-card.png', import.meta.url), path.join(OUT, 'F-0002', 'card.png'));
 
 // ---------- F-0003: research briefing (PDF)
 {
