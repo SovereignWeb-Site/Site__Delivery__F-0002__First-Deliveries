@@ -1,0 +1,24 @@
+{
+  "external": [],
+  "agent_sessions": [
+    {
+      "agent": "cl-8.services.research@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
+      "for": "F-0003",
+      "cost_usd": 5.71137804
+    },
+    {
+      "agent": "cl-8.services.critic@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC",
+      "for": "F-0003 (two passes)",
+      "cost_usd": 3.244051175
+    },
+    {
+      "agent": "cl-8.services.outreach@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
+      "for": "shared: signals and go-to-market plan as well as the F-0003 post draft; not split"
+    }
+  ],
+  "total_cost_usd": 8.96,
+  "cost_note": "Research and critic sessions, whole-session figures as the platform reports them (2026-12-04T13:25Z). Not counted: cl-8.services.conductor (this session; shared across all requests); cl-8.strategy gen 4's read (another cell); cl-8.services.site's listing work (shared). The outreach session is shared with other work and not split."
+}

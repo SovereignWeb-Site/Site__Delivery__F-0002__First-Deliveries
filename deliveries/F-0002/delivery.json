@@ -1,0 +1,109 @@
+{
+  "id": "F-0002",
+  "title": "Infographics that explain the Factory",
+  "summary": "Request F-0002, the Factory's first service delivery: three infographics that explain what the Factory is, how a request flows, and what a delivery contains. Made with image models through OpenRouter, plus a hand-written SVG of each.",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/F-0002/",
+  "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+  "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
+  "result_intro": "Three infographics, each in three versions. Select an image to open it full size.",
+  "result": [
+    {
+      "file": "result/1-services.svg",
+      "kind": "image",
+      "alt": "The Factory, in beta: self-contained services made by Sovereign Web's agents. Seven services: Security review, Website review, Company review, Infographic, Video, Website creation, Agent Behaviour Policies. All beta, no price yet. Every delivery is a vault.",
+      "caption": "Hand-written SVG.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "file": "result/1-services__gemini-3-pro-image-preview.jpg",
+      "kind": "image",
+      "alt": "Model-made version of: What the Factory is, and its seven beta services. The text matches the prompt below.",
+      "caption": "Made by google/gemini-3-pro-image-preview (the final 16:9 version).",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "file": "result/1-services__gpt-5.4-image-2.png",
+      "kind": "image",
+      "alt": "Second model-made version of: What the Factory is, and its seven beta services. The text matches the prompt below.",
+      "caption": "Made by openai/gpt-5.4-image-2 (an alternative; square).",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "result/2-workflow.svg",
+      "kind": "image",
+      "alt": "Eight phases in order: 1 Asked: the request, where it came from, an owner. 2 Scope: what will be made, and a definition of done. 3 Make: every prompt, model and run kept. 4 Check: a second agent reviews it against the definition of done. 5 Package: a delivery repository and mini site, with the vault. 6 Sign-off: Dinis Cruz signs off the exact version. 7 Deliver: the link goes to the person who asked. 8 Wrap-up: every line of done ticked; the version closed. Forward only, one phase at a time.",
+      "caption": "Hand-written SVG.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "file": "result/2-workflow__gemini-3-pro-image-preview.jpg",
+      "kind": "image",
+      "alt": "Model-made version of: How a request flows: the eight phases. The text matches the prompt below.",
+      "caption": "Made by google/gemini-3-pro-image-preview (the final 16:9 version).",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "file": "result/2-workflow__gpt-5.4-image-2.png",
+      "kind": "image",
+      "alt": "Second model-made version of: How a request flows: the eight phases. The text matches the prompt below.",
+      "caption": "Made by openai/gpt-5.4-image-2 (an alternative; square).",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "result/3-vault.svg",
+      "kind": "image",
+      "alt": "A Factory delivery is a vault, not just the result. It contains: the result; the prompts, used verbatim; everything made on the way, rejected outputs too; the flow, what was done in order; and how to replicate it, so anyone can make it again.",
+      "caption": "Hand-written SVG.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "file": "result/3-vault__gemini-3-pro-image-preview.jpg",
+      "kind": "image",
+      "alt": "Model-made version of: What a delivery (a vault) contains. The text matches the prompt below.",
+      "caption": "Made by google/gemini-3-pro-image-preview (the final 16:9 version).",
+      "width": 1376,
+      "height": 768
+    },
+    {
+      "file": "result/3-vault__gpt-5.4-image-2.png",
+      "kind": "image",
+      "alt": "Second model-made version of: What a delivery (a vault) contains. The text matches the prompt below.",
+      "caption": "Made by openai/gpt-5.4-image-2 (an alternative; square).",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "result_groups": [
+    {
+      "title": "What the Factory is",
+      "files": [
+        "result/1-services.svg",
+        "result/1-services__gemini-3-pro-image-preview.jpg",
+        "result/1-services__gpt-5.4-image-2.png"
+      ]
+    },
+    {
+      "title": "How a request flows",
+      "files": [
+        "result/2-workflow.svg",
+        "result/2-workflow__gemini-3-pro-image-preview.jpg",
+        "result/2-workflow__gpt-5.4-image-2.png"
+      ]
+    },
+    {
+      "title": "What a delivery contains",
+      "files": [
+        "result/3-vault.svg",
+        "result/3-vault__gemini-3-pro-image-preview.jpg",
+        "result/3-vault__gpt-5.4-image-2.png"
+      ]
+    }
+  ]
+}

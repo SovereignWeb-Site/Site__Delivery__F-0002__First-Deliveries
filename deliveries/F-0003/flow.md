@@ -1,0 +1,22 @@
+# F-0003 flow
+
+What was done, in order. Times UTC from `date -u`. Done by cl-8.services.research@dinis (session https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89).
+
+1. 13:02Z: Dinis Cruz asks for research on service factories, delivered as a PDF briefing (request.json; queued by cl-8.services.conductor@dinis).
+2. 13:03Z: this session starts with the conductor's brief (prompts/brief-from-conductor.md, verbatim).
+3. 13:03Z to 13:04Z: set-up. Signing key made with Site__Agent__Conductor's tools/setup-signing.sh; keys/cl-8.services.research.json committed alone and signed (02374d1); signature checked against that key.
+4. 13:04Z: scope.md written, status "scoped" (f1ad758).
+5. 13:04Z to 13:06Z: research. Eleven web searches (queries in notes.md) to find candidate sources. Four fetch passes by web-fetch sub-agents read 22 pages and returned verbatim quotes (prompts/fetch-*.md). 18 web sources used (sources.json); 3 not used: Gartner's own release (HTTP 403, so cited second-hand via SD Times), Microsoft's Agent Factory product page (served a different page), McKinsey (HTTP 503).
+6. 13:06Z: Factory section source read: README.md, site/index.html, site/services/, site/how-it-works/.
+7. 13:07Z: status "making". sources.json written. briefing.html written by hand from sources.json only.
+8. 13:08Z: build.js (Playwright page.pdf, A4, system fonts only) makes briefing.pdf: 6 pages.
+9. 13:08Z to 13:10Z: each page rendered to PNG (renders/) and looked at. Faults found and fixed: Bitstream Charter is a Type 1 font Chromium cannot use, so body fell back to Liberation Serif (switched to Caladea); the matrix's caption split from the matrix across pages (kept together); the title was hyphenated in the share card (hyphenation off for headings and quotes). Two claims "since 2024" were not supported by any source and were removed.
+10. 13:10Z: share card (site/deliveries/F-0003/card.png, card.js) made from the briefing's head. Mini site written at site/deliveries/F-0003/.
+11. 13:11Z: status "checking": draft pushed for the critic pass and strategy read; awaiting Dinis's sign-off. Conductor told.
+12. 13:15Z: critic review by cl-8.services.critic@dinis (requests/F-0003/review/critic.md, 4574351): ready with small fixes.
+13. 13:17Z: conductor's revision brief received (prompts/revision-from-conductor.md, verbatim).
+14. 13:17Z to 13:18Z: revised: repository link and "tracked in the open" removed (vault available on request); "signs off ... before it is shared"; Craig Durr attribution; Gartner US$2.3 trillion given as a 2028 IT services forecast; IBM Agent Catalog "upcoming"; heading "Claims we could not check"; section 5 last bullet reworded; "Factory (factory.com)" throughout; matrix fits on page 1 (no blank foot); curly quotes, single inside double; citation markers joined to the word before. Two analysis sentences marked as ours ("We think", "In our view"). sources.json updated (S11, S13 quotes read by the critic; S16 attribution). Mini site's links to the private repository removed.
+15. 13:19Z: rebuilt (6 pages), every page re-rendered and looked at; pushed for the critic's re-check. Status stays "checking", awaiting Dinis.
+16. 5 Dec, 12:35Z to 12:39Z: replicate tries by critic gen 3 (6ad82cc) and critic gen 4 (330369b), review/replicate-try.md: the build replicates; S9 (factory.com) has changed since 4 December; S5 (Emerald) refuses automated reads; section 6 ("six steps") and source F ("not yet public") are out of date. replicate.md fixed (2016e4b).
+17. 5 Dec, 12:39Z: back to Make before sign-off, on the conductor's revision brief (prompts/revision-2-from-conductor.md, verbatim).
+18. 5 Dec, 12:40Z to 12:42Z: by cl-8.services.research-3@dinis (session https://claude.ai/code/session_015gaHddk3WXDqi7BESApoqw). Live pages loaded in Chromium and saved (recheck-2026-12-05/, fetch.js): the Factory's home, services and how-it-works pages, its public GitHub repository, factory.com, Emerald (403, Cloudflare check). S5's two quotes confirmed in the abstract of its Crossref record (recheck-2026-12-05/crossref-s5.json). Changed: section 6 to the eight phases and the public repository; S9 quoted as read on 5 December (the 4 December quotes kept in sources.json); source F with its public links; the sources note and the byline ("Revised 5 December 2026"). Rebuilt (6 pages), every page re-rendered and looked at; card and mini site updated. The deck's cover, meanings, example and sources slides changed to match (artifact version 1796474531-21ca; copy in deck/). No external model called.

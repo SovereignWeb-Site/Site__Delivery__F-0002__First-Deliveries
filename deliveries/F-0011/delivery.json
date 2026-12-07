@@ -1,0 +1,19 @@
+{
+  "id": "F-0011",
+  "title": "Research briefing: an outsourced AI engine room",
+  "summary": "The engine room: an outsourced R&D and technical department for creative firms, agencies and publishers. A ten-page briefing. Prepared by the Factory (Sovereign Web) for Dinis Cruz.",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/F-0011/",
+  "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
+  "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+  "card": "card.png",
+  "card_alt": "The engine room: an outsourced R&D and technical department for creative firms, agencies and publishers. A research briefing by the Factory. Beta.",
+  "result": [
+    {
+      "file": "result/briefing.pdf",
+      "kind": "pdf",
+      "title": "Read the briefing (PDF, A4, 10 pages)",
+      "preview": "result/preview.png",
+      "alt": "The first page of the briefing: its title, byline and opening paragraphs."
+    }
+  ]
+}

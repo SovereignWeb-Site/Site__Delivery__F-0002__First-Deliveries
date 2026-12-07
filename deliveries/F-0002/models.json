@@ -1,0 +1,66 @@
+{
+  "external": [
+    {
+      "model": "google/gemini-3-pro-image-preview",
+      "via": "OpenRouter",
+      "parameters": {
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "usage": {
+          "include": true
+        }
+      },
+      "runs": 5,
+      "rejected": 1,
+      "prompt_tokens": 1210,
+      "completion_tokens": 10552,
+      "cost_usd": 0.68867964
+    },
+    {
+      "model": "openai/gpt-5-image",
+      "via": "OpenRouter",
+      "parameters": {
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "usage": {
+          "include": true
+        }
+      },
+      "runs": 6,
+      "rejected": 6,
+      "prompt_tokens": 1100,
+      "completion_tokens": 4428,
+      "cost_usd": 0
+    },
+    {
+      "model": "openai/gpt-5.4-image-2",
+      "via": "OpenRouter",
+      "parameters": {
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "usage": {
+          "include": true
+        }
+      },
+      "runs": 4,
+      "prompt_tokens": 8271,
+      "completion_tokens": 29239,
+      "cost_usd": 0.91693107
+    }
+  ],
+  "agent_sessions": [
+    {
+      "agent": "cl-8.services.infographic@dinis",
+      "session": "https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy",
+      "for": "made the prompts, ran the models, wrote the SVGs, checked every image"
+    }
+  ],
+  "total_cost_usd": 1.60561071,
+  "cost_note": "Model cost as OpenRouter reported it in each response (usage field of each OpenRouter response, as reported). Failed runs were charged 0; the agent's own session is not included."
+}

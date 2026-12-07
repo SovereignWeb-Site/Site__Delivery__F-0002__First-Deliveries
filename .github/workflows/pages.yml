@@ -1,0 +1,33 @@
+name: Pages
+# On every push to dev: build and check every delivery and the hub (tools/site.mjs), then deploy _site/ to
+# GitHub Pages (turned on by cl-1.infra, IaC ab7a147, at Dinis Cruz's "yes, combine them and turn Pages on").
+# Address: https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/ (no custom domain, no DNS).
+on:
+  push:
+    branches: [dev]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/site.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

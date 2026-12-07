@@ -1,0 +1,5 @@
+{
+  "external": [],
+  "agent_sessions": [],
+  "cost_note": "F-0011 has no cost.json in Site__Factory; the sessions and any external runs are described in flow.md and notes.md. Not counted here."
+}

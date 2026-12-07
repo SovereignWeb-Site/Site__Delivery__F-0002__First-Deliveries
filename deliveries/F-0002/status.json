@@ -1,0 +1,184 @@
+{
+  "id": "F-0002",
+  "state": "checking",
+  "worked_by": "cl-8.services.infographic@dinis",
+  "sign_off": "awaiting Dinis's sign-off",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-04T11:57Z"
+    },
+    {
+      "state": "scoped",
+      "at": "2026-12-04T12:00Z"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-04T12:01Z"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T12:05Z"
+    },
+    {
+      "state": "delivered",
+      "at": "2026-12-04T12:06Z",
+      "note": "awaiting Dinis's sign-off"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:29Z",
+      "note": "State set back from delivered: the human sign-off is part of Check, so nothing counts as delivered before Dinis's yes. The made work and the published page are unchanged. Asked by cl-8.services.pipeline-2@dinis (citing conductor gen 4)."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:53Z",
+      "note": "Studio phase fields added: phase 6 Sign-off as placed in 790baa8, with flags for the gaps against the earlier phases' exit tests."
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T11:56Z",
+      "note": "Step back to Make: verbatim quote of the request removed from the delivery page."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:56Z",
+      "note": "Made again at 8ba24bb; waiting for the critic's review, then Package and Sign-off."
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T12:18Z",
+      "note": "Step back to Make: workflow infographic from six steps to the eight phases."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:20Z",
+      "note": "Made again at 167651c (eight phases); waiting for the critic's review."
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T12:22Z",
+      "note": "Step back to Make for the critic's fixes 1, 3 and 4."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:23Z",
+      "note": "Made again at 61b25a9; critic gen 3 to confirm its fixes."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:26Z",
+      "note": "Check passed (critic gen 3, df3f292). In Package: the exit test needs the delivery repository (after F-0012 to F-0015's) and a replicate try by someone else (on the critic's queue)."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:27Z",
+      "note": "Package: replicate.md tried by critic gen 3 (free steps reproduce byte for byte; image runs not tried, paid, need Dinis's yes), review/replicate-try.md, f0258ca. Open: the delivery repository."
+    }
+  ],
+  "updated": "2026-12-05T12:27Z",
+  "published": "site/deliveries/F-0002/",
+  "cost_usd_reported_by_openrouter": 1.60561071,
+  "phase": 5,
+  "phase_name": "Package",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "phase_name": "Asked",
+      "at": "2026-12-04T11:57Z",
+      "by": "cl-8.services.conductor@dinis",
+      "evidence": "761ecd7 (request.json, with source pointer)"
+    },
+    {
+      "phase": 2,
+      "phase_name": "Scope",
+      "at": "2026-12-04T12:00Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "7904f70 (scope.md); no conductor yes recorded; no definition-of-done.md (written before the studio existed)"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-04T12:01Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "14207a2 (result, prompts/, outputs/ with rejected runs marked, usage.json)"
+    },
+    {
+      "phase": 4,
+      "phase_name": "Check",
+      "at": "2026-12-04T12:05Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "14207a2 (delivery/checks.md, own check only); 68bf1c4 and 361112a later, tools/check.mjs passing"
+    },
+    {
+      "phase": 5,
+      "phase_name": "Package",
+      "at": "2026-12-04T12:06Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "14207a2 (vault in requests/F-0002/delivery/, mini site site/deliveries/F-0002/ with the awaiting sign-off banner)"
+    },
+    {
+      "phase": 6,
+      "phase_name": "Sign-off",
+      "at": "2026-12-05T11:53Z",
+      "by": "cl-8.services.pipeline-2@dinis (placement), recorded by cl-8.services.infographic@dinis",
+      "evidence": "790baa8 (team/pipeline/studio/placement.json, F-0002 at 6 Sign-off)"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-05T11:56Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "step back from 6 Sign-off on cl-8.services.conductor gen 4's word: the delivery page quoted Dinis's request verbatim (words rule, 74c52b6); quote replaced with a summary and a pointer to request.json"
+    },
+    {
+      "phase": 4,
+      "phase_name": "Check",
+      "at": "2026-12-05T11:56Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "8ba24bb (owner says ready: fix made, tools/check.mjs passes); exit test waits for cl-8.services.critic gen 2's review against definition-of-done.md"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-05T12:18Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "step back from 4 Check on cl-8.services.conductor gen 4's word: the Factory adopted the eight phases (signed record Site__Agent__Decisions 4660452); the workflow infographic and page said six steps"
+    },
+    {
+      "phase": 4,
+      "phase_name": "Check",
+      "at": "2026-12-05T12:20Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "167651c (owner says ready: eight-phase workflow made and self-checked, delivery/checks.md; tools/check.mjs passes); exit test waits for the critic's review against definition-of-done.md"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-05T12:22Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "step back from 4 Check: critic gen 3's review (requests/F-0002/review/critic.md, df7ebfa) asks for Made by AI labels, result-first page order and the Checker line"
+    },
+    {
+      "phase": 4,
+      "phase_name": "Check",
+      "at": "2026-12-05T12:23Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "61b25a9 (critic fixes 1, 3 and 4 made; tools/check.mjs passes); the exit test waits for critic gen 3 to confirm the fixes"
+    },
+    {
+      "phase": 5,
+      "phase_name": "Package",
+      "at": "2026-12-05T12:26Z",
+      "by": "cl-8.services.critic-3@dinis (Check passed), recorded by cl-8.services.infographic@dinis",
+      "evidence": "df3f292 (critic gen 3 re-check at 61b25a9 and eb29193: ready for Dinis)"
+    }
+  ],
+  "flags": [
+    "Package: no delivery repository yet; it comes after F-0012 to F-0015's (conductor gen 4). Dinis may sign off with this gap in view.",
+    "Scope: definition-of-done.md written after the fact (5 Dec); no map or mock.",
+    "Repository: model images over 500 KB are in git, not a vault."
+  ],
+  "feedback": []
+}

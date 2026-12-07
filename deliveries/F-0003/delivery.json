@@ -1,0 +1,19 @@
+{
+  "id": "F-0003",
+  "title": "Research briefing on service factories",
+  "summary": "Service factories: from the production line to agent-made services. A six-page briefing. Prepared by the Factory (Sovereign Web) for Dinis Cruz.",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/F-0003/",
+  "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+  "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
+  "card": "card.png",
+  "card_alt": "Service factories: from the production line to agent-made services. A research briefing by the Factory. Beta.",
+  "result": [
+    {
+      "file": "result/briefing.pdf",
+      "kind": "pdf",
+      "title": "Read the briefing (PDF, A4, 6 pages)",
+      "preview": "result/preview.png",
+      "alt": "The first page of the briefing: its title, byline and opening paragraphs."
+    }
+  ]
+}
